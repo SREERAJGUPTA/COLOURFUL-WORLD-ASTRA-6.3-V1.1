@@ -1,0 +1,39 @@
+{
+  "samples": [
+    {
+      "Documents": 1,
+      "JSEventListeners": 54,
+      "Nodes": 285,
+      "JSHeapUsedSize": 4407668
+    },
+    {
+      "Documents": 1,
+      "JSEventListeners": 54,
+      "Nodes": 285,
+      "JSHeapUsedSize": 4508508
+    },
+    {
+      "Documents": 1,
+      "JSEventListeners": 54,
+      "Nodes": 285,
+      "JSHeapUsedSize": 4610432
+    },
+    {
+      "Documents": 1,
+      "JSEventListeners": 54,
+      "Nodes": 285,
+      "JSHeapUsedSize": 4720072
+    },
+    {
+      "Documents": 1,
+      "JSEventListeners": 54,
+      "Nodes": 285,
+      "JSHeapUsedSize": 4726364
+    }
+  ],
+  "errors": [],
+  "intro": true,
+  "drop": "Selected ray reaches the eye",
+  "red": "660",
+  "reset": "10"
+}
